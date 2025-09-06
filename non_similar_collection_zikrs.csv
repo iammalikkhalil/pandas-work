@@ -1,0 +1,288 @@
+﻿id,textAr,titleEn,titleUr,IsQuran,IsHadith,Reference,CharCount,translitration,translationEnglish,translationUrdu,rewards,qualities,hadith,hadithReference,hadithTranslationUr,hadithTranslationEn,similarity_score
+,"""اللَّهُمَّ ",,,,,,,,,,,,,,,,45
+id,Allahummah Azkar,English Title,Urdu Title,IsQuran,IsHadith,Reference,CharCount,translitration,translationEnglish,translationUrdu,Rewards,Qualities,Hadith,Hadith Reference,Hadith Translation Urdu,Hadith Translation English,6
+1,"""اللَّهُمَّ إِنِّي أَسْأَلُكَ الجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ""",Paradise & Safety,جنت و حفاظت,FALSE,TRUE,سنن أبي داود (792)، النسائي (5521),60,Allāhumma innī as’aluka al-jannata wa a‘ūdhu bika mina an-nār,O Allah! I ask You for Paradise and seek refuge in You from the Fire,اے اللہ! میں تجھ سے جنت مانگتا ہوں اور تجھ سے دوزخ کی پناہ مانگتا ہوں,Paradise,"Protection from Hellfire, Spiritual Elevation",,,,,54
+2,"""اللَّهُمَّ إِنِّي أَسْأَلُكَ الجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ """,Paradise & Refuge,جنت و پناہ,FALSE,TRUE,مسند أحمد (23133),142,"Allāhumma innī as’aluka al-jannata wa mā qarraba ilayhā min qawlin aw ‘amal, wa a‘ūdhu bika mina an-nār wa mā qarraba ilayhā min qawlin aw ‘amal","O Allah! I ask You for Paradise and whatever words or deeds that lead to it, and seek refuge from the Fire and whatever leads to it",اے اللہ! میں تجھ سے جنت اور جنت کے قریب ہونے والے ہر عمل اور کلمہ مانگتا ہوں اور دوزخ اور اس کے قریب لے جانے والے ہر عمل سے پناہ مانگتا ہوں,Paradise + Protection,"Protection from Hellfire, Reward for Actions",,,,,53
+4,"""اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ""",Comprehensive Protection,جامع پناہ,FALSE,TRUE,صحيح البخاري (1377)، مسلم (588),145,"Allāhumma innī a‘ūdhu bika min ‘adhābil-qabr, wa min ‘adhābi jahannam, wa min fitnatil-maḥyā wal-mamāt, wa min sharri fitnatil-masīḥid-dajjāl","O Allah! I seek refuge in You from the punishment of the grave, Hellfire, trials of life and death, and the evil of the false Messiah",اے اللہ! میں تجھ سے قبر کے عذاب، دوزخ کے عذاب، زندگی اور موت کے امتحان اور دجال کے فتنہ سے پناہ مانگتا ہوں,Protection from Trials,"Safety, Spiritual Protection",,,,,52
+5,"""‏ اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ ‏""",Protection from Enemies,دشمن سے حفاظت,FALSE,TRUE,سنن أبي داود (1537),70,Allāhumma innā naj‘aluka fī nuḥūrihim wa na‘ūdhu bika min shurūrihim,O Allah! We place You in their throats and seek refuge from their evils,اے اللہ! ہم تجھ کو ان کے گلے میں رکھیں اور ان کے شر سے پناہ مانگیں,Protection from Enemies,"Divine Support, Safety",,,,,53
+6,"""اللَّهُمَّ مُنْزِلَ الْكِتَابِ وَمُجْرِيَ السَّحَابِ وَهَازِمَ الأَحْزَابِ، اهْزِمْهُمْ وَانْصُرْنَا عَلَيْهِمْ ‏""", Victory over Enemies,دشمن پر فتح,FALSE,TRUE,صحيح البخاري (2999)، مسلم (1742),102,"Allāhumma munzila al-kitābi wa mujriya as-saḥābi wa hāzima al-aḥzāb, ihzimhum wansurnā ‘alayhim","O Allah! Sender of the Book, Controller of clouds, Destroyer of enemies, defeat them and grant us victory",اے اللہ! جو کتاب نازل کرنے والا، بادل چلانے والا اور دشمنوں کو شکست دینے والا ہے، ان کو شکست دے اور ہماری مدد فرما,Victory in Battles,"Divine Help, Strength",,,,,47
+7,"""اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ""", Rescue the Oppressed Believers,کمزور مؤمنوں کی مدد کریں,FALSE,TRUE,صحيح البخاري (2937),52,Allāhumma anji al-mustad‘afīna mina al-mu’minīn,O Allah! Save the oppressed believers,اے اللہ! کمزور مؤمنوں کو نجات دے,Protection of the Weak,"Mercy, Protection",,,,,50
+8,"""اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَك""",Protection from the Day of Judgment,قیامت کے دن کے عذاب سے حفاظت,FALSE,TRUE,سنن الترمذي (3599),46,Allāhumma qinī ‘adhābaka yawma tab‘athu ‘ibādak,O Allah! Protect me from Your punishment on the Day You resurrect Your servants,اے اللہ! مجھے اپنے عذاب سے بچا، جب تو اپنے بندوں کو اٹھائے گا,Protection from Punishment,"Mercy, Safety",,,,,44
+9,"""اللَّهُمَّ رَبَّ السَّمَوَاتِ وَرَبَّ الأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ رَبَّنَا وَرَبَّ كُلِّ شَىْءٍ فَالِقَ الْحَبِّ وَالنَّوَى وَمُنْزِلَ التَّوْرَاةِ وَالإِنْجِيلِ وَالْفُرْقَانِ أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَىْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ اللَّهُمَّ أَنْتَ
+ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَىْءٌ وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَىْءٌ وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَىْءٌ وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَىْءٌ اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ """,Supplication for Debt Relief and Provision,قرض کی ادائیگی اور رزق کی دعا,FALSE,TRUE,صحيح مسلم (2713),430,Allāhumma rabba as-samāwāti wa rabba al-arḍi … wa aghninā mina al-faqr,"O Allah! Lord of the heavens, earth, and the mighty Throne, Lord of all things, I seek refuge from all evil under Your control; You are the First, the Last, the Evident, the Hidden; settle our debts and enrich us from poverty",اے اللہ! آسمانوں، زمین اور عظیم عرش کا رب، سب چیزوں کا رب، ہر چیز کے شر سے پناہ مانگتا ہوں، تو سب سے پہلے، سب سے آخر، ظاہر اور باطن ہے، ہمارے قرض کو ادا فرما اور ہمیں فقر سے آزاد فرما,"Debt Relief, Wealth","Protection, Abundance",,,,,53
+10,""" اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا لَكَ مَمَاتُهَا وَمَحْيَاهَا إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ"""," Supplication for Life, Death, and Well-being",زندگی، موت اور عافیت کی دعا,FALSE,TRUE,صحيح مسلم (2712),167,Allāhumma khalaqta nafsī wa anta tawaffāhā … Allāhumma innī as’aluka al-‘āfiyah,"O Allah! You created my soul; its life and death are Yours. Protect it if alive, forgive it if dead; I ask You for well-being",اے اللہ! تو نے میری جان بنائی، اور اسے اپنے پاس لینے والا ہے، اگر زندہ رکھی تو حفاظت فرما، اگر مر گئی تو معاف فرما، میں تجھ سے عافیت مانگتا ہوں,"Health, Protection","Safety, Wellbeing",,,,,48
+11,""" اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا""", Dying and Living by Your Name,تیرے نام سے موت اور زندگی,FALSE,TRUE,صحيح البخاري (6324),35,Allāhumma bismika amūtu wa aḥyā,O Allah! In Your name I die and live,اے اللہ! تیرے نام سے میں مرتا اور جیتا ہوں,Divine Protection,Life & Death in Allah's Will,,,,,51
+12,"""‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ وَالْجُنُونِ وَالْجُذَامِ وَمِنْ سَيِّئِ الأَسْقَام""",Seeking Refuge from Diseases,بیماریوں سے پناہ کی دعا,FALSE,TRUE,سنن أبي داود (1554),88,"Allāhumma innī a‘ūdhu bika mina al-baraṣi wal-junūni wal-judhām, wa min sayyi’il-asqām","O Allah! I seek refuge from leprosy, insanity, leprosy, and severe illnesses",اے اللہ! میں تجھ سے لب سفید، پاگل پن، جذام اور بری بیماریوں سے پناہ مانگتا ہوں,Protection from Diseases,"Health, Safety",,,,,53
+13,"""اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ، اشْفِهِ وَأَنْتَ الشَّافِي، لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا """, Prayer for Healing,شفاء کی دعا,FALSE,TRUE,صحيح البخاري (5743)، مسلم (2191),114,"Allāhumma rabba an-nāsi adhhibi al-ba’s, ishfi anta ash-shāfī, lā shifā’a illā shifā’uka, shifā’an lā yughadiru saqamā","O Allah! Lord of mankind! Remove illness, grant healing; You are the Healer; there is no cure except Yours",اے اللہ! لوگوں کے رب! بیماری کو دور فرما، شفاء دے، تو ہی شافی ہے، شفاء تیرے سوا کوئی نہیں,Healing,"Health, Divine Cure",,,,,49
+14,""" اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً"""," Supplication for Beneficial Knowledge, Good Provision, and Accepted Deeds",فائدہ مند علم، پاکیزہ رزق اور قبول شدہ عمل کی دعا,FALSE,TRUE,سنن ابن ماجه (925),79,"Allāhumma innī as’aluka ‘ilman nāfi‘an, wa rizqan ṭayyiban, wa ‘amalan mutaqabbalan","O Allah! I ask You for beneficial knowledge, pure sustenance, and accepted deeds",اے اللہ! میں تجھ سے نافع علم، پاکیزہ رزق اور قبول شدہ عمل مانگتا ہوں,"Knowledge, Sustenance, Acceptance","Guidance, Spiritual Growth",,,,,49
+15,""" اللَّهُمَّ بَارِكْ لِي فِيمَا أَعْطَيْتَ""",Prayer for Blessing in What Has Been Given,دی گئی چیز میں برکت کی دعا,FALSE,TRUE,سنن الترمذي (464),36,Allāhumma bārik lī fīmā a‘ṭayta,O Allah! Bless me in what You have given me,اے اللہ! جو کچھ تو نے مجھے دیا ہے اس میں برکت دے,Blessings,"Gratitude, Increase in Rizq",,,,,50
+16,"""اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَاىَ الَّتِي فِيهَا مَعَاشِي""",Prayer for the Reform of Religion and Worldly Life, دین اور دنیا کی اصلاح کی دعا,FALSE,TRUE,صحيح مسلم (2720),97,Allāhumma aṣliḥ lī dīnī alladhī huwa ‘iṣmatu amrī …,"O Allah! Rectify my religion which is the safeguard of my affairs, and rectify my worldly life in which my livelihood lies",اے اللہ! میرے دین کو درست فرما جو میری حفاظت ہے اور میری دنیا کو بھی جس میں میرا روزگار ہے,Spiritual & Material Wellbeing,"Guidance, Stability",,,,,55
+17,"""‏ اللَّهُمَّ ارْزُقْنِي حُبَّكَ وَحُبَّ مَنْ يَنْفَعُنِي حُبُّهُ عِنْدَكَ اللَّهُمَّ مَا رَزَقْتَنِي مِمَّا أُحِبُّ فَاجْعَلْهُ قُوَّةً لِي فِيمَا تُحِبُّ اللَّهُمَّ وَمَا زَوَيْتَ عَنِّي مِمَّا أُحِبُّ فَاجْعَلْهُ لِي فَرَاغًا فِيمَا تُحِبُّ""",Prayer for Love of Allah and Beneficial Love, اللہ کی محبت اور مفید محبت کی دعا,FALSE,TRUE,سنن الترمذي (3490),213,Allāhumma urzuqnī ḥubbak … fāj‘alhu lī farāghan fīmā tuḥibb,"O Allah! Grant me Your love and the love of those whose love benefits me with You; make what You have granted me a source of strength, and what You have kept away a relief",اے اللہ! مجھے اپنا محبت عطا فرما اور جس کی محبت تجھ سے فائدہ پہنچائے، اسے بھی محبوب فرما، جو رزق تو نے دیا اسے قوت بنا اور جو منع کیا اسے فرصت,Love of Allah & Beneficial People,"Guidance, Inner Strength",,,,,51
+18,"""اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَاىَ وَأَهْلِي وَمَالِي‏"""," Supplication for Forgiveness and Well-being in Religion, World, Family, and Wealth",دین، دنیا، اہلِ خانہ اور مال میں عفو و عافیت کی دعا,FALSE,TRUE,سنن أبي داود (5074),87,Allāhumma innī as’aluka al-‘afwa wal-‘āfiyata fī dīnī wa dunyāya …,"O Allah! I ask You for forgiveness and well-being in my religion, world, family, and wealth",اے اللہ! میں تجھ سے اپنے دین، دنیا، اہل اور مال میں عفو اور عافیت مانگتا ہوں,"Forgiveness, Protection","Safety, Wellbeing",,,,,51
+19,"""اللَّهُمَّ ابْسُطْ عَلَيْنَا مِنْ بَرَكَاتِكَ، وَرَحْمَتِكَ، وَفَضْلِكَ، وَرِزْقِكَ""","Prayer for Blessings, Mercy, Grace, and Provision",برکت، رحمت، فضل اور رزق کی دعا,FALSE,TRUE,الطبراني في الدعاء (1035),73,Allāhumma ibsuṭ ‘alaynā min barakātika …,"O Allah! Spread upon us Your blessings, mercy, bounty, and sustenance",اے اللہ! اپنی برکت، رحمت، فضل اور رزق ہم پر نازل فرما,"Blessings, Rizq","Abundance, Divine Support",,,,,55
+20,"""اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ""",Supplication for Sufficiency Through Halal and Wealth from Allah’s Grace,حلال سے کفایت اور اللہ کے فضل سے مالداری کی دعا,FALSE,TRUE,سنن الترمذي (3563),77,"Allāhumma ikfinī biḥalālika ‘an ḥarāmik, wa aghninī bifaḍlika ‘amman siwāk","O Allah! Suffice me with Your lawful against Your prohibited, and enrich me by Your bounty from others",اے اللہ! مجھے اپنے حلال سے حرام کی ضرورت سے بچا اور اپنی فضیلت سے دوسروں پر محتاج نہ کر,"Contentment, Rizq","Self-sufficiency, Divine Protection",,,,,53
+21,"اَللَّهُمَّ اِغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي""","Prayer for Forgiveness, Mercy, Guidance, Health, and Provision",مغفرت، رحمت، ہدایت، صحت اور رزق کی دعا,FALSE,TRUE,صحيح مسلم (2697),66,Allāhumma ighfir lī warḥamnī wahdinī wa ‘āfinī warzuqnī,"O Allah! Forgive me, have mercy upon me, guide me, grant me wellbeing, and provide for me",اے اللہ! مجھے بخش دے، مجھ پر رحم فرما، ہدایت دے، عافیت دے اور رزق عطا فرما,"Forgiveness, Guidance, Provision","Mercy, Protection",,,,,58
+22,اللَّهُمَّ لاَ سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلاً، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلاً, Prayer for Ease in Difficulties,مشکلات میں آسانی کی دعا,FALSE,TRUE,صحيح ابن حبان (2427),88,Allāhumma lā sahlā illā mā ja‘altahu sahlā …,"O Allah! Nothing is easy except what You make easy, and You can make the difficult easy",اے اللہ! آسانی کے سوا کوئی چیز آسان نہیں، اور تو چاہے تو غم کو آسان کر دیتا ہے,"Ease, Relief","Comfort, Faith in Allah",,,,,51
+23,"""اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا ""","Protection Around Us, Not Upon Us",ہمارے گرد و نواح کی حفاظت، ہمارے اوپر نہیں,FALSE,TRUE,صحيح البخاري (1014),36,Allāhumma ḥawālaynā wa lā ‘alaynā,O Allah! Let it be around us and not upon us,اے اللہ! ہمارے اردگرد ہو مگر ہمارے اوپر نہ ہو,Protection,"Safety, Divine Shield",,,,,55
+24,"""اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لاَ إِلَهَ إِلاَّ أَنْتَ""",Supplication for Mercy and Reliance on Allah,رحمت کی امید اور اللہ پر بھروسہ کی دعا,FALSE,TRUE,سنن أبي داود (5090),115,Allāhumma raḥmataka arjū … lā ilāha illā anta,"O Allah! I hope for Your mercy, do not leave me to myself even for the blink of an eye, and rectify all my affairs",اے اللہ! میں تیری رحمت کی امید رکھتا ہوں، مجھے اپنی نفس پر ایک پل بھی نہ چھوڑ، اور میرے تمام کام درست فرما,"Mercy, Guidance","Total Reliance, Protection",,,,,54
+25,"""اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ، وَتَعْلَمُ وَلاَ أَعْلَمُ، وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي 
+فِي دِينِي وَمَعَاشِيوَعَاقِبَةِ أَمْرِي ـ أَوْ قَالَ عَاجِلِ أَمْرِي وَآجِلِهِ   فَاقْدُرْهُ لِي، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي ـ أَوْ قَالَ فِي عَاجِلِ أَمْرِي وَآجِلِهِ ـ فَاصْرِفْهُ
+ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ رَضِّنِي بِهِ‏.‏ وَيُسَمِّي حَاجَتَهُ""", The Istikhara Prayer (Seeking Guidance from Allah),استخارہ کی دعا (اللہ سے رہنمائی طلب کرنا),FALSE,TRUE,صحيح البخاري (1162),542,Allāhumma innī astakhīruka bi‘ilmik … wa yusammī ḥājatahu,"O Allah! I seek Your guidance by Your knowledge, Your power by Your might, and ask from Your great bounty; ordain it for me if it is good, and avert it if it is harmful",اے اللہ! میں تیری علم و قدرت سے استخارہ کرتا ہوں، تیرے فضل عظیم سے مانگتا ہوں، اگر یہ امر میرے لیے بہتر ہو تو مقدر فرما اور اگر نقصان دہ ہو تو دور فرما,"Decision Making, Guidance","Wisdom, Reliance on Allah",,,,,46
+26,"""اللَّهُمَّ صَيِّبًا نَافِعًا""", Prayer for Beneficial Rain,نفع بخش بارش کی دعا,FALSE,TRUE,صحيح البخاري (1032),26,Allāhumma ṣayyiban nāfi‘ā,O Allah! [Grant] beneficial rain,اے اللہ! برکت والا بارش دے,Provision,"Blessing, Sustenance",,,,,46
+27,""" اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا‏""", Prayer to Keep Satan Away,شیطان سے پناہ اور رزق میں شیطان کی دوری کی دعا,FALSE,TRUE,صحيح البخاري (141),68,Allāhumma jannibnā ash-shayṭāna …,O Allah! Keep us away from Satan and protect our provision from him,اے اللہ! ہمیں شیطان سے بچا اور شیطان کو ہمارے رزق سے دور رکھ,Protection,"Safety, Purity of Rizq",,,,,54
+28,""" اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْرًا مِنْهُ""",Prayer for Blessing and Better Provision,: برکت اور بہتر رزق کی دعا,FALSE,TRUE,سنن أبي داود (3769),53,Allāhumma bārik lanā fīhi wa aṭ‘imnā khayran minhu,O Allah! Bless it for us and provide us better than it,اے اللہ! اس میں ہمیں برکت دے اور اس سے بہتر کھانا عطا فرما,Blessings,"Gratitude, Divine Provision",,,,,54
+29,"""اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي وَأَسْقِ مَنْ أَسْقَانِي""",Prayer for Those Who Feed and Give Drink, کھلانے اور پلانے والوں کے لیے دعا,FALSE,TRUE,صحيح مسلم (2055),55,Allāhumma aṭ‘im man aṭ‘amanī wa asqi man asqānī,O Allah! Feed those who fed me and give drink to those who gave me drink,اے اللہ! جس نے مجھے کھلایا اسے کھلائے اور جس نے مجھے پلایا اسے پلائے,Reciprocity,"Charity, Blessing",,,,,48
+30,"""اللَّهُمَّ بَارِكْ لَهُمْ فِي مَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ‏"""," Prayer for Blessing, Forgiveness, and Mercy for Others", دوسروں کے لیے برکت، مغفرت اور رحمت کی دعا,FALSE,TRUE,صحيح مسلم (2042),70,Allāhumma bārik lahum fīmā razaqtahum …,"O Allah! Bless their sustenance, forgive them, and have mercy on them",اے اللہ! جو رزق دیا ان میں برکت دے، معاف فرما اور رحمت فرما,Blessings,"Mercy, Forgiveness",,,,,47
+31,""" اللَّهُمَّ حِجَّةٌ لاَ رِيَاءَ فِيهَا وَلاَ سُمْعَةَ""", Prayer for a Hajj Free of Ostentation and Seeking Fame, حج کی دعا جو ریا اور شہرت سے پاک ہو,FALSE,TRUE,سنن ابن ماجه (2890),46,Allāhumma ḥijjatun lā riyā’a fīhā wa lā sum‘ah,O Allah! [Grant] Hajj free of ostentation and show-off,اے اللہ! حج قبول ہو جو ریاکاری اور دکھاوا سے پاک ہو,Accepted Hajj,"Sincerity, Devotion",,,,,47
+32,"""اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ أَسْأَلُكَ خَيْرَهُ وَخَيْرَ مَا صُنِعَ لَهُ وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ""",Supplication When Wearing a New Garment, نیا لباس پہننے کی دعا,FALSE,TRUE,سنن أبي داود (4023),125,Allāhumma laka al-ḥamdu anta kasawtanīhi …,"O Allah! All praise is Yours; I ask You for its goodness and what it was made for, and I seek refuge in You from its evil and what it was made for",اے اللہ! تمام تعریفیں تجھے پہنچتی ہیں، میں اس کے خیر اور اچھائی کے لیے تجھ سے مانگتا ہوں اور اس کے شر سے تیری پناہ مانگتا ہوں,"Blessings, Protection","Gratitude, Divine Safety",,,,,51
+33,,,,,,,0,,,,,,,,,,0
+34,Rabi Azkar,English Title,Urdu Title,,,,0,,,,,,,,,,8
+35,"""رَبِّ ابْنِ لِي عِندَكَ بَيْتًا فِي الْجَنَّةِ""",Prayer for a House in Paradise,جنت میں گھر کی دعا,✅,❌,سورة التحريم: 11,40,Rabbi ibni li ‘indaka baytan fil-jannah,My Lord! Build for me a house in Paradise,اے رب! میرے لیے جنت میں ایک گھر بنا دے,Paradise Home,"Spiritual Reward, Hope",,,,,52
+37,""" بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ""",Bedtime Supplication for Protection,سونے سے پہلے حفاظت کی دعا,❌,✅,صحيح البخاري (6320)، مسلم (2714),148,"Bismika rabbi wada‘tu janbi, wabika arfa‘uhu, in amsakta nafsi farhamha, wa in arsaltaha fahfazha bima tahfazu bihi ‘ibadaka as-saliheen","In Your name, O Lord, I lay down my side and raise it; if You take my soul, have mercy on it; if You send it back, protect it",اے رب! تیرے نام سے میں اپنی جان کو رکھتا اور اٹھاتا ہوں، اگر تو مجھے پکڑ لے تو رحم فرما، اگر چھوڑ دے تو اپنی حفاظت میں رکھ,Safety in Sleep,"Protection, Divine Care",,,,,46
+38,"""اللَّهُ اللَّهُ رَبِّي لاَ أُشْرِكُ بِهِ شَيْئًا""",Affirmation of Tawheed (Oneness of Allah),توحید کا اقرار,❌,✅,سنن الترمذي (3529),42,Allahu Allahu rabbi la ushriku bihi shay’an,"Allah, Allah! My Lord, I do not associate anything with Him",اللہ اللہ! میرا رب، میں اس کے ساتھ کسی کو شریک نہیں کرتا,Tawheed,"Faith, Monotheism",,,,,49
+39, رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةًۭ طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ, Prayer for Righteous Offspring, نیک اولاد کی دعا,✅,❌,سورة آل عمران: 38,69,"Rabbi hab li min ladunka dhurriyyatan tayyibah, innaka sami‘ud-du‘a’","My Lord! Grant me good offspring from You; indeed, You are the Hearer of prayer",اے رب! مجھے اپنی طرف سے نیک اولاد عطا فرما، بے شک تو دعا سننے والا ہے,Good Offspring,"Blessing, Family Righteousness",,,,,60
+42, رَبِّ زِدْنِي عِلْمًا,Supplication for Increase in Knowledge,علم میں اضافے کی دعا,✅,❌,سورة طه: 114,19,Rabbi zidni ‘ilma,My Lord! Increase me in knowledge,اے رب! مجھے علم میں اضافہ فرما,Knowledge,"Wisdom, Learning",,,,,41
+43,رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَل لِّي مِن لَّدُنكَ سُلْطَانًا نَّصِيرًا,"Supplication for True Entrance, Exit, and Divine Support",سچائی کے راستے میں داخلے اور حمایت کی دعا,✅,❌,سورة الإسراء: 80,99,"Rabbi adkhilni mudkhala sidqin wa akhrijni mukhraja sidqin, waj‘al li min ladunka sultanan naseera","My Lord! Admit me with truth, let me exit with truth, and grant me a supporting authority from You",اے رب! مجھے سچائی کے ساتھ داخل فرما، سچائی کے ساتھ باہر نکال، اور میرے لیے اپنی طرف سے مددگار اختیار فرما,"Guidance, Protection","Integrity, Support",,,,,51
+44,رَبِّ أَفْرِغْ عَلَيَّ صَبْرًا وَثَبِّتْنِي,Supplication for Patience and Steadfastness,صبر اور استقامت کی دعا,✅,❌,سورة البقرة: 250,39,Rabbi afrigh ‘alayya sabran wa thabbitni,My Lord! Pour patience upon me and make me firm,اے رب! مجھ پر صبر نازل فرما اور میرا ایمان ثابت رکھ,"Patience, Strength","Steadfastness, Resilience",,,,,74
+45,رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ,Supplication to Not Be Left Alone — The Best Heir,تنہا نہ چھوڑنے کی دعا,✅,❌,سورة الأنبياء: 89,50,Rabbi la tadharni fardan wa anta khayru al-waaritheen,My Lord! Do not leave me alone; You are the best inheritor,اے رب! مجھے اکیلا نہ چھوڑ اور تو بہترین وارث ہے,"Companionship, Divine Support","Reliance on Allah, Security",,,,,62
+46,رَبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا,Supplication for Mercy on Parents as They Raised Me,والدین کی رحمت کی دعا,✅,❌,سورة الإسراء: 24,41,Rabbi irhamhuma kama rabbayani sagheera,My Lord! Have mercy on them as they brought me up when I was small,اے رب! ان پر رحم فرما جیسا انہوں نے میری پرورش کی چھوٹے ہونے پر,Mercy for Parents,"Gratitude, Compassion",,,,,47
+47,,,,,,,0,,,,,,,,,,0
+48,أَعُوذُ,,,,,,,,,,,,,,,,30
+49,A'udhu Azkar,English Title,Urdu Title,,,,0,,,,,,,,,,8
+56,,,,,,,0,,,,,,,,,,0
+57,رَبَّنَا ,,,,,,8,,,,,,,,,,42
+58,Rabana (Quranic) Azkar,English Title,Urdu Title,,,Surah Refernce,0,,,,,,,,,,11
+99,,,,,,,0,,,,,,,,,,0
+100,اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ,,,,,,29,,,,,,,,,,49
+101,Darood Shareef ,English Title,Urdu Title,,,,0,,,,,,,,,,7
+106,"اللهم صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، ‏‏‏‏‏‏ ‏‏‏‏‏‏وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ وَبَارَكْتَ عَلَى إِبْرَاهِيمَ وَآلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، والسلام كما قد علمتم .
+","Supplication for Blessings, Prayers, and Peace upon Prophet Muhammad ﷺ and His Family",نبی اکرم ﷺ اور اہل بیت پر صلوٰۃ و برکت اور سلام کی دعا,❌,✅,صحيح ابن خزيمة (714),194,"Allahumma salli ‘ala Muhammadin wa ‘ala aali Muhammad, wa barik ‘ala Muhammadin wa ‘ala aali Muhammad, kama sallayta wa barakta ‘ala Ibrahima wa aali Ibrahima, innaka Hameedun Majeed, was-salamu kama qad ‘alimtum.",Send prayers and blessings upon Muhammad and his family as You did upon Ibrahim and his family,اے اللہ! محمد اور آل محمد پر درود بھیج اور برکت بھیج جیسے ابراہیم اور ان کے اہل بیت پر بھیجا,"Spiritual Elevation, Acceptance","Divine Praise, Blessing",,,,,74
+109,"اللهم صل عليٰ محمد النبى الأمي، عليه السّلام
+",,,❌,✅,جزء من روايات الدعاء (مرسل),36,"Allahumma salli ‘ala Muhammadin nabiyyil-ummiyyi, ‘alayhis-salam.","Send prayers and peace upon Muhammad, the unlettered Prophet",اے اللہ! محمد نبی امی پر درود بھیج، سلامتی ہو ان پر,"Peace, Spiritual Elevation","Devotion, Honor",,,,,55
+110,Masnoon,,,,,,0,,,,,,,,,,0
+111,Morning,,,,,,,,,,,,,,,,0
+113,"قُلْ هُوَ اللهُ أَحَدٌ ۞ اللهُ الصَّمَدُ ۞ لَمْ يَلِدْ وَلَمْ يُولَدْ ۞ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
+قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۞ مِن شَرِّ مَا خَلَقَ۞ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۞ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۞ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ
+قُلْ أَعُوذُ بِرَبِّ النَّاس ۞ مَلِكِ النَّاسِ۞ إِلَهِ النَّاسِ ۞ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۞ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۞ مِنَ الْجِنَّةِ وَ النَّاسِ
+","Three Quls: To Suffice You in All Your
+Matters","تین قل: آپ کے تمام معاملات کے لیے کافی
+
+
+
+
+
+
+
+
+
+
+",TRUE,FALSE,"سورہ الاخلاص 112:1–4
+سورہ الفلق 113:1–5
+سورہ الناس 114:1–6",376,"Qul huwal-lāhu 'aḥad
+Allāhuṣ-ṣamad
+Lam yalid wa lam yūlad
+Wa lam yakun lahu kufuwan 'aḥad .
+
+
+Qul a'ūdhu bi rabbil-falaq
+Min sharri mā khalaq
+Wa min sharri ghāsiqin idhā waqab
+Wa min sharri an-naffāthāti fil-ʿuqad
+Wa min sharri ḥāsidin idhā ḥasad
+
+Qul a'ūdhu bi rabbin-nās
+Malikin-nās
+Ilāhin-nās
+Min sharri al-waswāsil-khannās
+Alladhī yuwaswisu fī ṣudūrin-nās
+Minal-jinnati wan-nās
+
+","“Say: He is Allah, who is One. Allah, the Perfect Self-Sufficient Master. He neither begets nor was He begotten, nor is there to Him any equivalent.” [al-Ikhlas 112:1-4]
+“Say: I seek refuge in the Lord of daybreak, from the evil of that which He created, from the evil of darkness when it settles, from the evil of the blowers in knots (those who practice magic), and from the evil of an envier when he envies.” [al-Falaq 113:1-5]
+“Say: I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer (a devil), who whispers evil into the breasts of mankind, from among the jinn and mankind.” [an-Naas: 114:1-6]
+
+
+","کہہ دیجئے: وہ اللہ ایک ہے۔
+اللہ بےنیاز ہے۔
+نہ اس نے کسی کو جنا اور نہ وہ جنا گیا۔
+اور نہ کوئی اس کا ہمسر ہے۔
+
+
+کہہ دیجئے: میں پناہ مانگتا ہوں صبح کے رب کی،
+ہر اُس چیز کے شر سے جو اس نے پیدا کی،
+اور اندھیری رات کے شر سے جب وہ چھا جائے،
+اور گرہوں میں پھونک مارنے والیوں کے شر سے،
+اور حسد کرنے والے کے شر سے جب وہ حسد کرے۔
+
+کہہ دیجئے: میں پناہ مانگتا ہوں لوگوں کے رب کی،
+لوگوں کے بادشاہ کی،
+لوگوں کے معبود کی،
+وسوسہ ڈالنے والے شیطان کے شر سے،
+جو لوگوں کے سینوں میں وسوسہ ڈالتا ہے،
+(خواہ) وہ جنوں میں سے ہو یا انسانوں میں سے۔
+
+","Protection from all harm and evils
+Equivalent to reciting one-third of the Qur’an
+Brings closeness to Allah and increases Tawheed (belief in oneness)","Short and easy to memorize
+Very powerful in expressing pure monotheism
+Recognized in Hadith as equal to ⅓ of the Qur’an","حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، قَالَ أَخْبَرَنِي ابْنُ أَبِي ذِئْبٍ، عَنْ أَبِي أَسِيدٍ الْبَرَّادِ، عَنْ مُعَاذِ بْنِ عَبْدِ اللَّهِ بْنِ خُبَيْبٍ، عَنْ أَبِيهِ، أَنَّهُ قَالَ خَرَجْنَا فِي لَيْلَةِ مَطَرٍ وَظُلْمَةٍ شَدِيدَةٍ نَطْلُبُ رَسُولَ اللَّهِ صلى الله عليه وسلم لِيُصَلِّيَ لَنَا فَأَدْرَكْنَاهُ فَقَالَ ‏""‏ أَصَلَّيْتُمْ ‏""‏ ‏.‏ فَلَمْ أَقُلْ شَيْئًا فَقَالَ ‏""‏ قُلْ ‏""‏ ‏.‏ فَلَمْ أَقُلْ شَيْئًا ثُمَّ قَالَ ‏""‏ قُلْ ‏""‏ ‏.‏ فَلَمْ أَقُلْ شَيْئًا ثُمَّ قَالَ ‏""‏ قُلْ ‏""‏ ‏.‏ فَقُلْتُ يَا رَسُولَ اللَّهِ مَا أَقُولُ قَالَ ‏""‏ ‏{‏ قُلْ هُوَ اللَّهُ أَحَدٌ ‏}‏ وَالْمُعَوِّذَتَيْنِ حِينَ تُمْسِي وَحِينَ تُصْبِحُ ثَلاَثَ مَرَّاتٍ تَكْفِيكَ مِنْ كُلِّ شَىْءٍ ‏""‏ ‏.‏
+سنن أبي داود: ٥٠٨٢
+
+",,"Narrated Abdullah ibn Khubayb:
+We went out one rainy and intensely dark night to look for the Messenger of Allah (ﷺ) to lead us in prayer, and when we found him, he asked: Have you prayed?, but I did not say anything. So he said: Say, but I did not say anything. He again said: Say, but I did not say anything. He then said: Say. So I said: What am I to say? He said: Say: ""Say, He is Allah, One,"" and al-Mu'awwadhatan three times in the morning and evening; they will serve you for every purpose.
+(Sunan Abi Dawud 5082)
+","حضرت عبداللہ بن خبیب رضی اللہ عنہ بیان کرتے ہیں:
+ہم ایک شدید اندھیرے اور بارش والی رات میں رسول اللہ ﷺ کو تلاش کرنے نکلے تاکہ آپ ہمیں نماز پڑھائیں۔
+ہم آپ ﷺ کو پا گئے، تو آپ نے فرمایا:
+""کیا تم نے نماز پڑھ لی؟""
+میں نے کوئی جواب نہ دیا۔
+پھر آپ ﷺ نے فرمایا: ""پڑھ!""
+میں پھر بھی خاموش رہا۔
+آپ نے دوبارہ فرمایا: ""پڑھ!""
+میں نے پھر بھی کچھ نہ کہا۔
+پھر تیسری بار آپ ﷺ نے فرمایا: ""پڑھ!""
+میں نے عرض کیا: ""یا رسول اللہ! میں کیا پڑھوں؟""
+تو آپ ﷺ نے فرمایا:
+""سورۃ الإخلاص (قُلْ هُوَ اللَّهُ أَحَدٌ)، سورۃ الفلق اور سورۃ الناس (یعنی معوذتین) کو صبح و شام تین بار پڑھا کرو، یہ تمہیں ہر چیز سے کافی ہوں گی۔""",56
+137,,,,,,,,,,,,,,,,,0
+138,,,,,,,,,,,,,,,,,0
+139,,,,,,,,,,,,,,,,,0
+140,,,,,,,,,,,,,,,,,0
+141,,,,,,,,,,,,,,,,,0
+142,,,,,,,,,,,,,,,,,0
+143,,,,,,,,,,,,,,,,,0
+144,,,,,,,,,,,,,,,,,0
+145,,,,,,,,,,,,,,,,,0
+146,,,,,,,,,,,,,,,,,0
+147,,,,,,,,,,,,,,,,,0
+148,,,,,,,,,,,,,,,,,0
+149,,,,,,,,,,,,,,,,,0
+150,,,,,,,,,,,,,,,,,0
+151,,,,,,,,,,,,,,,,,0
+152,,,,,,,,,,,,,,,,,0
+153,,,,,,,,,,,,,,,,,0
+154,,,,,,,,,,,,,,,,,0
+155,,,,,,,,,,,,,,,,,0
+156,,,,,,,,,,,,,,,,,0
+157,,,,,,,,,,,,,,,,,0
+158,,,,,,,,,,,,,,,,,0
+159,,,,,,,,,,,,,,,,,0
+160,,,,,,,,,,,,,,,,,0
+161,,,,,,,,,,,,,,,,,0
+162,,,,,,,,,,,,,,,,,0
+163,,,,,,,,,,,,,,,,,0
+164,,,,,,,,,,,,,,,,,0
+165,,,,,,,,,,,,,,,,,0
+166,,,,,,,,,,,,,,,,,0
+167,,,,,,,,,,,,,,,,,0
+168,,,,,,,,,,,,,,,,,0
+169,,,,,,,,,,,,,,,,,0
+170,,,,,,,,,,,,,,,,,0
+171,,,,,,,,,,,,,,,,,0
+172,,,,,,,,,,,,,,,,,0
+173,,,,,,,,,,,,,,,,,0
+174,,,,,,,,,,,,,,,,,0
+175,,,,,,,,,,,,,,,,,0
+176,,,,,,,,,,,,,,,,,0
+177,,,,,,,,,,,,,,,,,0
+178,,,,,,,,,,,,,,,,,0
+179,,,,,,,,,,,,,,,,,0
+180,,,,,,,,,,,,,,,,,0
+181,,,,,,,,,,,,,,,,,0
+182,,,,,,,,,,,,,,,,,0
+183,,,,,,,,,,,,,,,,,0
+184,,,,,,,,,,,,,,,,,0
+185,,,,,,,,,,,,,,,,,0
+186,,,,,,,,,,,,,,,,,0
+187,,,,,,,,,,,,,,,,,0
+188,,,,,,,,,,,,,,,,,0
+189,,,,,,,,,,,,,,,,,0
+190,,,,,,,,,,,,,,,,,0
+191,,,,,,,,,,,,,,,,,0
+192,,,,,,,,,,,,,,,,,0
+193,,,,,,,,,,,,,,,,,0
+194,,,,,,,,,,,,,,,,,0
+195,,,,,,,,,,,,,,,,,0
+196,,,,,,,,,,,,,,,,,0
+197,,,,,,,,,,,,,,,,,0
+198,,,,,,,,,,,,,,,,,0
+199,,,,,,,,,,,,,,,,,0
+200,,,,,,,,,,,,,,,,,0
+201,,,,,,,,,,,,,,,,,0
+202,,,,,,,,,,,,,,,,,0
+203,,,,,,,,,,,,,,,,,0
+204,,,,,,,,,,,,,,,,,0
+205,,,,,,,,,,,,,,,,,0
+206,,,,,,,,,,,,,,,,,0
+207,,,,,,,,,,,,,,,,,0
+208,,,,,,,,,,,,,,,,,0
+209,,,,,,,,,,,,,,,,,0
+210,,,,,,,,,,,,,,,,,0
+211,,,,,,,,,,,,,,,,,0
+212,,,,,,,,,,,,,,,,,0
+213,,,,,,,,,,,,,,,,,0
+214,,,,,,,,,,,,,,,,,0
+215,,,,,,,,,,,,,,,,,0
+216,,,,,,,,,,,,,,,,,0
+217,,,,,,,,,,,,,,,,,0
+218,,,,,,,,,,,,,,,,,0
+219,,,,,,,,,,,,,,,,,0
+220,,,,,,,,,,,,,,,,,0
+221,,,,,,,,,,,,,,,,,0
+222,,,,,,,,,,,,,,,,,0
+223,,,,,,,,,,,,,,,,,0
+224,,,,,,,,,,,,,,,,,0
+225,,,,,,,,,,,,,,,,,0
+226,,,,,,,,,,,,,,,,,0
+227,,,,,,,,,,,,,,,,,0
+228,,,,,,,,,,,,,,,,,0
+229,,,,,,,,,,,,,,,,,0
+230,,,,,,,,,,,,,,,,,0
+231,,,,,,,,,,,,,,,,,0
+232,,,,,,,,,,,,,,,,,0
+233,,,,,,,,,,,,,,,,,0
+234,,,,,,,,,,,,,,,,,0
+235,,,,,,,,,,,,,,,,,0
+236,,,,,,,,,,,,,,,,,0
+237,,,,,,,,,,,,,,,,,0
+238,,,,,,,,,,,,,,,,,0
+239,,,,,,,,,,,,,,,,,0
+240,,,,,,,,,,,,,,,,,0
+241,,,,,,,,,,,,,,,,,0
+242,,,,,,,,,,,,,,,,,0
+243,,,,,,,,,,,,,,,,,0
+244,,,,,,,,,,,,,,,,,0
+245,,,,,,,,,,,,,,,,,0
+246,,,,,,,,,,,,,,,,,0
+247,,,,,,,,,,,,,,,,,0
+248,,,,,,,,,,,,,,,,,0
+249,,,,,,,,,,,,,,,,,0
+250,,,,,,,,,,,,,,,,,0
+251,,,,,,,,,,,,,,,,,0
+252,,,,,,,,,,,,,,,,,0
+253,,,,,,,,,,,,,,,,,0
+254,,,,,,,,,,,,,,,,,0
+255,,,,,,,,,,,,,,,,,0
+256,,,,,,,,,,,,,,,,,0
+257,,,,,,,,,,,,,,,,,0
+258,,,,,,,,,,,,,,,,,0
+259,,,,,,,,,,,,,,,,,0
+260,,,,,,,,,,,,,,,,,0
+261,,,,,,,,,,,,,,,,,0
+262,,,,,,,,,,,,,,,,,0
+263,,,,,,,,,,,,,,,,,0
+264,,,,,,,,,,,,,,,,,0
+265,,,,,,,,,,,,,,,,,0
+266,,,,,,,,,,,,,,,,,0
+267,,,,,,,,,,,,,,,,,0
+268,,,,,,,,,,,,,,,,,0
+269,,,,,,,,,,,,,,,,,0
+270,,,,,,,,,,,,,,,,,0
+271,,,,,,,,,,,,,,,,,0
+272,,,,,,,,,,,,,,,,,0
+273,,,,,,,,,,,,,,,,,0
+274,,,,,,,,,,,,,,,,,0
+275,,,,,,,,,,,,,,,,,0
+276,,,,,,,,,,,,,,,,,0
+277,,,,,,,,,,,,,,,,,0
+278,,,,,,,,,,,,,,,,,0
