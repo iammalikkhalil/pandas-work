@@ -1,0 +1,104 @@
+ Expected:
+ TableInfo {
+     name = 'Surah',
+     columns = {    
+ Column {
+    name = 'ayahCount',
+    type = 'INTEGER',
+    affinity = '3',
+    notNull = 'true',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'chronologicalOrder',
+    type = 'INTEGER',
+    affinity = '3',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'endGlobalAyahId',
+    type = 'INTEGER',
+    affinity = '3',
+    notNull = 'true',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'hasBismillah',
+    type = 'INTEGER',
+    affinity = '3',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'mukattaatLetters',
+    type = 'TEXT',
+    affinity = '2',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'nameArabic',
+    type = 'TEXT',
+    affinity = '2',
+    notNull = 'true',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'nameEnglish',
+    type = 'TEXT',
+    affinity = '2',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'nameTransliteration',
+    type = 'TEXT',
+    affinity = '2',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'revelationPlace',
+    type = 'TEXT',
+    affinity = '2',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+    name = 'rukuCount',
+    type = 'INTEGER',
+    affinity = '3',
+    notNull = 'false',
+    primaryKeyPosition = '0',
+    defaultValue = 'undefined'
+ },
+ Column {
+     name = 'startGlobalAyahId',
+     type = 'INTEGER',
+     affinity = '3',
+     notNull = 'true',
+     primaryKeyPosition = '0',
+     defaultValue = 'undefined'
+  },
+  Column {
+     name = 'surahId',
+     type = 'INTEGER',
+     affinity = '3',
+     notNull = 'true',
+     primaryKeyPosition = '1',
+     defaultValue = 'undefined'
+  }
+       },
+       foreignKeys = { }
+       indices = { }
+   }

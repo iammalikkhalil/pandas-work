@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1e5d79d0-e91e-4d94-95b3-490e18b96f66",
+    "isFeatured": true,
+    "text": "Morning Adhkar",
+    "description": "Protective remembrances and duas for the morning after Fajr",
+    "orderIndex": 2,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "56ec4425-f462-4caa-a8ae-cc59ff63b3a3",
+    "isFeatured": true,
+    "text": "Evening Adhkar",
+    "description": "Protective remembrances and duas for the evening before Maghrib",
+    "orderIndex": 3,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "8008e1fb-8f70-4e2d-8cba-d720f20fa46d",
+    "isFeatured": false,
+    "text": "Salawat & Darood",
+    "description": "Blessings and salutations upon Prophet Muhammad ﷺ",
+    "orderIndex": 4,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "62e83093-4baf-4eaf-b4c0-145ee2ef15d5",
+    "isFeatured": false,
+    "text": "Rabbana Duas",
+    "description": "Quranic supplications beginning with \"Our Lord\" (Rabbana)",
+    "orderIndex": 5,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "1fbc2b39-f784-4f5c-91b6-670d95cb5d3c",
+    "isFeatured": false,
+    "text": "Allahumma Supplications",
+    "description": "Prophetic duas starting with \"O Allah\" (Allahumma)",
+    "orderIndex": 6,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "58b6f1c5-8e66-4bde-b149-907bf8ffe836",
+    "isFeatured": false,
+    "text": "Rabbi Adhkar",
+    "description": "Personal supplications beginning with \"My Lord\" (Rabi)",
+    "orderIndex": 7,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "07fe5a58-87d6-4b43-a5de-ba2ff08bfe65",
+    "isFeatured": true,
+    "text": "After Prayer Adhkar",
+    "description": "Dhikr and supplications to recite after the five daily prayers",
+    "orderIndex": 1,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": "93dcd185-4c12-4a14-a6ae-bd4ef8c21282",
+    "isFeatured": false,
+    "text": "Aouzo Adhkar",
+    "description": "Prayers for protection and seeking refuge in Allah from evil",
+    "orderIndex": 8,
+    "createdAt": "2025-09-05 12:58:59.72529",
+    "updatedAt": "2025-09-05 12:58:59.72529",
+    "isDeleted": false,
+    "deletedAt": null
+  }
+]

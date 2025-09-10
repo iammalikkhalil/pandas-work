@@ -13,16 +13,17 @@ csv_files = {
 }
 
 # Output DB - This will be your SINGLE database
-db_file = "jariya.db"
+db_file = "quran.db"
+
 
 # --- Create complete schema for single database ---
 schema = """
--- Room internal tables (REQUIRED)
+
+-- room_master_table (Room keeps identity hash here at runtime)
 CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY, identity_hash TEXT);
 
--- Quran tables
 CREATE TABLE Surah (
-    surahId INTEGER PRIMARY KEY,
+    surahId INTEGER NOT NULL PRIMARY KEY,
     nameArabic TEXT NOT NULL,
     nameTransliteration TEXT,
     nameEnglish TEXT,
@@ -30,48 +31,70 @@ CREATE TABLE Surah (
     revelationPlace TEXT,
     chronologicalOrder INTEGER,
     rukuCount INTEGER,
-    hasBismillah INTEGER DEFAULT 1,
+    hasBismillah INTEGER NOT NULL DEFAULT 1,
     mukattaatLetters TEXT,
     startGlobalAyahId INTEGER NOT NULL,
     endGlobalAyahId INTEGER NOT NULL
 );
 
+CREATE INDEX idx_surah_name_english ON Surah(nameEnglish);
+CREATE INDEX idx_surah_name_arabic ON Surah(nameArabic);
+CREATE INDEX idx_surah_revelation ON Surah(revelationPlace);
+
+
 CREATE TABLE Juz (
-    juzId INTEGER PRIMARY KEY,
+    juzId INTEGER NOT NULL PRIMARY KEY,
     startGlobalAyahId INTEGER NOT NULL,
     endGlobalAyahId INTEGER NOT NULL
 );
+CREATE INDEX idx_juz_start ON Juz(startGlobalAyahId);
+CREATE INDEX idx_juz_end ON Juz(endGlobalAyahId);
+
 
 CREATE TABLE Page (
-    pageNumber INTEGER PRIMARY KEY,
+    pageNumber INTEGER NOT NULL PRIMARY KEY,
     startGlobalAyahId INTEGER NOT NULL,
     endGlobalAyahId INTEGER NOT NULL
 );
+CREATE INDEX idx_page_start ON Page(startGlobalAyahId);
+CREATE INDEX idx_page_end ON Page(endGlobalAyahId);
+
 
 CREATE TABLE Ruku (
-    rukuId INTEGER PRIMARY KEY,
+    rukuId INTEGER NOT NULL PRIMARY KEY,
     surahId INTEGER NOT NULL,
     rukuNumberInSurah INTEGER,
     startGlobalAyahId INTEGER NOT NULL,
     endGlobalAyahId INTEGER NOT NULL
 );
+CREATE INDEX idx_ruku_surah ON Ruku(surahId);
+CREATE INDEX idx_ruku_start ON Ruku(startGlobalAyahId);
+CREATE INDEX idx_ruku_end ON Ruku(endGlobalAyahId);
+
 
 CREATE TABLE HizbQuarter (
-    hizbQuarterId INTEGER PRIMARY KEY,
+    hizbQuarterId INTEGER NOT NULL PRIMARY KEY,
     hizbNumber INTEGER NOT NULL,
     quarterNumberInHizb INTEGER NOT NULL,
     startGlobalAyahId INTEGER NOT NULL,
     endGlobalAyahId INTEGER NOT NULL
 );
+CREATE INDEX idx_hizb_number ON HizbQuarter(hizbNumber);
+CREATE INDEX idx_hizb_start ON HizbQuarter(startGlobalAyahId);
+CREATE INDEX idx_hizb_end ON HizbQuarter(endGlobalAyahId);
+
 
 CREATE TABLE Manzil (
-    manzilId INTEGER PRIMARY KEY,
+    manzilId INTEGER NOT NULL PRIMARY KEY,
     startGlobalAyahId INTEGER NOT NULL,
     endGlobalAyahId INTEGER NOT NULL
 );
+CREATE INDEX idx_manzil_start ON Manzil(startGlobalAyahId);
+CREATE INDEX idx_manzil_end ON Manzil(endGlobalAyahId);
+
 
 CREATE TABLE Ayah (
-    globalAyahId INTEGER PRIMARY KEY,
+    globalAyahId INTEGER NOT NULL PRIMARY KEY,
     surahId INTEGER NOT NULL,
     ayahNumberInSurah INTEGER NOT NULL,
     ayahKey TEXT UNIQUE NOT NULL,
@@ -80,8 +103,8 @@ CREATE TABLE Ayah (
     rukuId INTEGER,
     hizbQuarterId INTEGER,
     manzilId INTEGER,
-    isSajda INTEGER DEFAULT 0,
-    sajdaType TEXT DEFAULT 'none',
+    isSajda INTEGER NOT NULL DEFAULT 0,
+    sajdaType TEXT NOT NULL DEFAULT 'none',
     textArabic TEXT NOT NULL,
     textArabicUthmani TEXT,
     textArabicNoTashkeel TEXT,
@@ -89,7 +112,6 @@ CREATE TABLE Ayah (
     charCount INTEGER
 );
 
--- Indexes for performance
 CREATE INDEX idx_ayah_surah ON Ayah(surahId);
 CREATE INDEX idx_ayah_juz ON Ayah(juzId);
 CREATE INDEX idx_ayah_page ON Ayah(pageNumber);
@@ -99,27 +121,9 @@ CREATE INDEX idx_ayah_manzil ON Ayah(manzilId);
 CREATE INDEX idx_ayah_key ON Ayah(ayahKey);
 CREATE INDEX idx_ayah_surah_ayah ON Ayah(surahId, ayahNumberInSurah);
 
-CREATE INDEX idx_surah_name_english ON Surah(nameEnglish);
-CREATE INDEX idx_surah_name_arabic ON Surah(nameArabic);
-CREATE INDEX idx_surah_revelation ON Surah(revelationPlace);
-
-CREATE INDEX idx_juz_start ON Juz(startGlobalAyahId);
-CREATE INDEX idx_juz_end ON Juz(endGlobalAyahId);
-
-CREATE INDEX idx_page_start ON Page(startGlobalAyahId);
-CREATE INDEX idx_page_end ON Page(endGlobalAyahId);
-
-CREATE INDEX idx_ruku_surah ON Ruku(surahId);
-CREATE INDEX idx_ruku_start ON Ruku(startGlobalAyahId);
-CREATE INDEX idx_ruku_end ON Ruku(endGlobalAyahId);
-
-CREATE INDEX idx_hizb_number ON HizbQuarter(hizbNumber);
-CREATE INDEX idx_hizb_start ON HizbQuarter(startGlobalAyahId);
-CREATE INDEX idx_hizb_end ON HizbQuarter(endGlobalAyahId);
-
-CREATE INDEX idx_manzil_start ON Manzil(startGlobalAyahId);
-CREATE INDEX idx_manzil_end ON Manzil(endGlobalAyahId);
 """
+
+
 
 # --- Build the complete database ---
 conn = sqlite3.connect(db_file)
