@@ -41,11 +41,14 @@ CREATE INDEX idx_surah_name_english ON Surah(nameEnglish);
 CREATE INDEX idx_surah_name_arabic ON Surah(nameArabic);
 CREATE INDEX idx_surah_revelation ON Surah(revelationPlace);
 
-
 CREATE TABLE Juz (
     juzId INTEGER NOT NULL PRIMARY KEY,
     startGlobalAyahId INTEGER NOT NULL,
-    endGlobalAyahId INTEGER NOT NULL
+    endGlobalAyahId INTEGER NOT NULL,
+    juzName TEXT,
+    transliteration TEXT,
+    translationUr TEXT,
+    translationEn TEXT
 );
 CREATE INDEX idx_juz_start ON Juz(startGlobalAyahId);
 CREATE INDEX idx_juz_end ON Juz(endGlobalAyahId);

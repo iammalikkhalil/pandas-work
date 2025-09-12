@@ -1,31 +1,31 @@
-﻿juzId,startGlobalAyahId,endGlobalAyahId
-1,1,147
-2,148,258
-3,259,383
-4,384,515
-5,516,639
-6,640,750
-7,751,898
-8,899,1040
-9,1041,1199
-10,1200,1327
-11,1328,1477
-12,1478,1647
-13,1648,1801
-14,1802,2028
-15,2029,2213
-16,2214,2482
-17,2483,2672
-18,2673,2874
-19,2875,3213
-20,3214,3384
-21,3385,3562
-22,3563,3731
-23,3732,4088
-24,4089,4263
-25,4264,4509
-26,4510,4704
-27,4705,5103
-28,5104,5240
-29,5241,5671
-30,5672,6235
+﻿juzId,startGlobalAyahId,endGlobalAyahId,juzName,transliteration,translationUr,translationEn
+1,1,147,الم,Alif Lām Mīm,الم,Alif Lam Meem
+2,148,258,سَيَقُولُ,Sayakūlu,سَيَقُولُ,He will say
+3,259,383,تِلْكَ الرُّسُلُ,Tilka r-rusul,تِلْكَ الرُّسُلُ,Those messengers
+4,384,515,لَنْ تَنَالُوا,Lan tanālū,لَنْ تَنَالُوا,You will never attain
+5,516,639,وَالْمُحْصَنَاتُ,Wal-muḥṣanāt,وَالْمُحْصَنَاتُ,The women
+6,640,750,لَا يُحِبُّ اللَّهُ,Lā yuḥibbu-llāh,لَا يُحِبُّ اللَّهُ,Allah does not like
+7,751,898,وَإِذَا سَمِعُوا,Wa-idhā samiʿū,وَإِذَا سَمِعُوا,And when they hear
+8,899,1040,وَلَوْ أَنَّنَا,Wa law annanā,وَلَوْ أَنَّنَا,And if We had
+9,1041,1199,قَدْ أَفْلَحَ,Qad aflaḥa,قَدْ أَفْلَحَ,He has certainly succeeded
+10,1200,1327,وَاعْلَمُوا,Waʿlamū,وَاعْلَمُوا,And know
+11,1328,1477,يَعْتَذِرُونَ,Yaʿtadhirūn,يَعْتَذِرُونَ,They will make excuses
+12,1478,1647,وَمَا مِن دَابَّةٍ,Wa mā min dābbah,وَمَا مِن دَابَّةٍ,And there is no creature
+13,1648,1801,وَمَا أُبَرِّئُ,Wa mā ubarriʾu,وَمَا أُبَرِّئُ,And I do not absolve
+14,1802,2028,رُبَمَا,Rubamā,رُبَمَا,Perhaps
+15,2029,2213,سُبْحَانَ,Subaḥāna,سُبْحَانَ,Glory be to
+16,2214,2482,قَالَ أَلَمْ,Qāla alam,قَالَ أَلَمْ,He said: Did not
+17,2483,2672,اقْتَرَبَ,Iqtarabat,اقْتَرَبَ,Has approached
+18,2673,2874,قَدْ أَفْلَحَ,Qad aflaḥa,قَدْ أَفْلَحَ,He has succeeded
+19,2875,3213,وَقَالَ الَّذِينَ,Wa qāla-lladhīna,وَقَالَ الَّذِينَ,And those who said
+20,3214,3384,أَمَّنْ خَلَقَ,Amman khalaq,أَمَّنْ خَلَقَ,Is He who created
+21,3385,3562,اتْلُ مَا أُوحِيَ,Atlu mā ūḥiya,اتْلُ مَا أُوحِيَ,Recite what has been revealed
+22,3563,3731,وَمَنْ يَقْنُتْ,Wa man yaqnut,وَمَنْ يَقْنُتْ,And whoever devoutly obeys
+23,3732,4088,وَمَا لِيَ,Wa mā liya,وَمَا لِيَ,And what is [wrong] with me
+24,4089,4263,فَمَنْ أَظْلَمُ,Faman aẓlamu,فَمَنْ أَظْلَمُ,Then who is more unjust
+25,4264,4509,إِلَيْهِ يُرَدُّ,Ilayhi yuraddu,إِلَيْهِ يُرَدُّ,To Him will be returned
+26,4510,4704,حم,Ḥā Mīm,حم,Ha Meem
+27,4705,5103,قَالَ فَمَا خَطْبُكُمْ,Qāla famā khaṭbukum,قَالَ فَمَا خَطْبُكُمْ,He said: What is your affair?
+28,5104,5240,قَدْ سَمِعَ اللَّهُ,Qad samiʿa-llāh,قَدْ سَمِعَ اللَّهُ,Indeed Allah has heard
+29,5241,5671,تَبَارَكَ الَّذِي,Tabāraka-lladhī,تَبَارَكَ الَّذِي,Blessed is He
+30,5672,6235,عَمَّ,ʿAmma,عَمَّ,About what
